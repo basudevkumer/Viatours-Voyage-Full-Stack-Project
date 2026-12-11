@@ -5,17 +5,9 @@ import ExperiencesQuickChips from "@/sections/activities/ExperiencesQuickChips";
 import ExperienceCategories from "@/sections/activities/ExperienceCategories";
 import ExperienceDiscovery from "@/sections/activities/ExperienceDiscovery";
 import PopularExperiences from "@/sections/activities/PopularExperiences";
-import ExperienceCollections from "@/sections/activities/ExperienceCollections";
-import DestinationCrossSell from "@/sections/activities/DestinationCrossSell";
 import BuildYourDay from "@/sections/activities/BuildYourDay";
 import DayPlanInquiry from "@/sections/activities/DayPlanInquiry";
-import ExperiencesGroupBanner from "@/sections/activities/ExperiencesGroupBanner";
-import ExperiencesExpertBlock from "@/sections/activities/ExperiencesExpertBlock";
-import LocalExperiences from "@/sections/activities/LocalExperiences";
-import ExperiencesSocialProof from "@/sections/activities/ExperiencesSocialProof";
-import ExperiencePartnerBlock from "@/sections/activities/ExperiencePartnerBlock";
 import ExperienceFAQ from "@/sections/activities/ExperienceFAQ";
-import ExperiencesCTA from "@/sections/activities/ExperiencesCTA";
 import StickyMobileBar from "@/components/shared/StickyMobileBar";
 import Skeleton from "@/components/ui/Skeleton";
 import Reveal from "@/components/animation/Reveal";
@@ -87,38 +79,14 @@ export default function ActivitiesPage() {
         {/* 5. Most popular experiences (Carousel on mobile, grid on desktop) */}
         <PopularExperiences />
 
-        {/* 6. Collections (each card applies a real filter rule) */}
-        <ExperienceCollections />
-
-        {/* 7. Destination cross-sell (data-driven tabs + link to tours & destinations) */}
-        <DestinationCrossSell />
-
-        {/* 8. Build your perfect day (Client hunting step 1: interactive day planner) */}
+        {/* 6. Build your perfect day (Client hunting step 1: interactive day planner) */}
         <BuildYourDay />
 
-        {/* 9. Lead capture form (Day plan submission / bespoke custom activities) */}
+        {/* 7. Lead capture form (Day plan submission / bespoke custom activities) */}
         <DayPlanInquiry />
 
-        {/* 10. Private & group buyouts CTABanner */}
-        <ExperiencesGroupBanner />
-
-        {/* 11. Talk to a travel expert (factual contact info + free suggestion CTA) */}
-        <ExperiencesExpertBlock />
-
-        {/* 12. Local experiences (editorial spotlight of real experiences) */}
-        <LocalExperiences />
-
-        {/* 13. Social proof & operational guarantees StatsBar */}
-        <ExperiencesSocialProof />
-
-        {/* 14. Partner with us (supply-side host recruitment) */}
-        <ExperiencePartnerBlock />
-
-        {/* 15. FAQ with FAQPage JSON-LD schema */}
+        {/* 8. FAQ with FAQPage JSON-LD schema */}
         <ExperienceFAQ />
-
-        {/* 16. Newsletter form + final conversion CTABanner */}
-        <ExperiencesCTA />
       </Reveal>
 
       {/* Global Sticky Mobile Action Bar */}
