@@ -2,19 +2,12 @@ import { createMetadata } from "@/lib/seo";
 import { SITE_CONFIG } from "@/lib/site";
 import AboutHero from "@/sections/about/AboutHero";
 import AboutPillars from "@/sections/about/AboutPillars";
-import AboutPrinciples from "@/sections/about/AboutPrinciples";
 import AboutStats from "@/sections/about/AboutStats";
 import AboutHowItWorks from "@/sections/about/AboutHowItWorks";
 import AboutTrust from "@/sections/about/AboutTrust";
-import AboutTeam from "@/sections/about/AboutTeam";
-import AboutMilestones from "@/sections/about/AboutMilestones";
-import AboutReviews from "@/sections/about/AboutReviews";
 import AboutPlanTrip from "@/sections/about/AboutPlanTrip";
-import AboutGroupBanner from "@/sections/about/AboutGroupBanner";
 import AboutPartnerBlock from "@/sections/about/AboutPartnerBlock";
-import AboutContactVisit from "@/sections/about/AboutContactVisit";
 import AboutFAQ from "@/sections/about/AboutFAQ";
-import AboutFinalCTA from "@/sections/about/AboutFinalCTA";
 import StickyMobileBar from "@/components/shared/StickyMobileBar";
 import Reveal from "@/components/animation/Reveal";
 import { getAboutStats, getAboutContent } from "@/services/aboutService";
@@ -94,44 +87,23 @@ export default async function AboutPage() {
         {/* 2. What We Do — 3 Pillars (Destinations, Tours, Experiences) */}
         <AboutPillars pillars={content.pillars} stats={stats} />
 
-        {/* 3. How We Help You Plan (4 Operating Principles) */}
-        <AboutPrinciples principles={content.principles} />
-
-        {/* 4. By the Numbers (Live Catalog Counts) */}
+        {/* 3. By the Numbers (Live Catalog Counts) */}
         <AboutStats statsList={stats.statsList} />
 
-        {/* 5. How It Works (4-Step Booking Journey) */}
+        {/* 4. How It Works (4-Step Booking Journey) */}
         <AboutHowItWorks processSteps={content.processSteps} />
 
-        {/* 6. Trust & Transparency (Policies, Payments, Support) */}
+        {/* 5. Trust & Transparency (Policies, Payments, Support) */}
         <AboutTrust trustGuarantees={content.trustGuarantees} />
 
-        {/* 7. Our Team (Hidden until verified team data exists) */}
-        <AboutTeam team={content.team} />
-
-        {/* 8. Our Story / Milestones (Hidden until verified milestone data exists) */}
-        <AboutMilestones milestones={content.milestones} />
-
-        {/* 9. Traveler Feedback (Hidden until verified review data exists) */}
-        <AboutReviews reviews={content.testimonials} />
-
-        {/* 10. Plan My Trip (Client Hunting Lead Block) */}
+        {/* 6. Plan My Trip (Client Hunting Lead Block) */}
         <AboutPlanTrip />
 
-        {/* 11. Groups & Corporate Travel (Revenue Quote Banner) */}
-        <AboutGroupBanner />
-
-        {/* 12. Partner with Us (Local Guides & Trade Collaborations) */}
+        {/* 7. Partner with Us (Local Guides & Trade Collaborations) */}
         <AboutPartnerBlock />
 
-        {/* 13. Contact & Visit (Factual Contact Info & Office Location) */}
-        <AboutContactVisit />
-
-        {/* 14. Company FAQ & FAQPage Schema */}
+        {/* 8. Company FAQ & FAQPage Schema */}
         <AboutFAQ />
-
-        {/* 15. Newsletter & Closing CTABanner */}
-        <AboutFinalCTA />
       </Reveal>
 
       {/* Persistent Dismissible Mobile Sticky CTA Bar */}

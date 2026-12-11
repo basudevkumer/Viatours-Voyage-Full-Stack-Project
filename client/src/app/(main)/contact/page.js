@@ -7,7 +7,6 @@ import ContactProcess from "@/sections/contact/ContactProcess";
 import ContactQuickHelp from "@/sections/contact/ContactQuickHelp";
 import ContactFAQ from "@/sections/contact/ContactFAQ";
 import ContactLocation from "@/sections/contact/ContactLocation";
-import ContactNewsletter from "@/sections/contact/ContactNewsletter";
 import Skeleton from "@/components/ui/Skeleton";
 import Container from "@/components/shared/Container";
 
@@ -111,9 +110,6 @@ export default function ContactPage() {
 
       {/* 6. Office Location & Map (only if address exists) */}
       <ContactLocation />
-
-      {/* 7. Low-emphasis Newsletter & Back-to-top */}
-      <ContactNewsletter />
     </main>
   );
 }
