@@ -4,17 +4,10 @@ import ToursHero from "@/sections/tours/ToursHero";
 import ToursQuickChips from "@/sections/tours/ToursQuickChips";
 import TourDiscovery from "@/sections/tours/TourDiscovery";
 import PopularTours from "@/sections/tours/PopularTours";
-import TravelStyles from "@/sections/tours/TravelStyles";
-import DestinationDiscovery from "@/sections/tours/DestinationDiscovery";
 import SpecialDeals from "@/sections/tours/SpecialDeals";
 import TravelConfidence from "@/sections/tours/TravelConfidence";
-import ToursSocialProof from "@/sections/tours/ToursSocialProof";
 import ToursCustomTripRequest from "@/sections/tours/ToursCustomTripRequest";
-import ToursGroupBanner from "@/sections/tours/ToursGroupBanner";
-import ToursExpertBlock from "@/sections/tours/ToursExpertBlock";
-import TravelInspiration from "@/sections/tours/TravelInspiration";
 import FAQ from "@/sections/tours/FAQ";
-import ToursFinalCTA from "@/sections/tours/ToursFinalCTA";
 import StickyMobileBar from "@/components/shared/StickyMobileBar";
 import Skeleton from "@/components/ui/Skeleton";
 import Reveal from "@/components/animation/Reveal";
@@ -83,38 +76,17 @@ export default function ToursPage() {
         {/* 4. Popular Tours (Travelers' Favourites) */}
         <PopularTours />
 
-        {/* 5. Travel Styles Filter Cards */}
-        <TravelStyles />
-
-        {/* 6. Destination Discovery */}
-        <DestinationDiscovery />
-
-        {/* 7. Special Deals (Honest Savings, Auto-hides if empty) */}
+        {/* 5. Special Deals (Honest Savings, Auto-hides if empty) */}
         <SpecialDeals />
 
-        {/* 8. Travel Confidence (Factual Operational Standards) */}
+        {/* 6. Travel Confidence (Factual Operational Standards) */}
         <TravelConfidence />
 
-        {/* 9. Social Proof (Operational Metrics) */}
-        <ToursSocialProof />
-
-        {/* 10. Client Hunting Step 1: Custom Trip Request */}
+        {/* 7. Custom Trip Request */}
         <ToursCustomTripRequest />
 
-        {/* 11. Client Hunting Step 2: Private & Group Departures */}
-        <ToursGroupBanner />
-
-        {/* 12. Talk to a Travel Expert */}
-        <ToursExpertBlock />
-
-        {/* 13. Travel Inspiration (Blog Guides) */}
-        <TravelInspiration />
-
-        {/* 14. Frequently Asked Questions with JSON-LD Schema */}
+        {/* 8. Frequently Asked Questions with JSON-LD Schema */}
         <FAQ />
-
-        {/* 15. Newsletter & Final Conversion CTA */}
-        <ToursFinalCTA />
       </Reveal>
 
       {/* Global Sticky Mobile Action Bar */}
