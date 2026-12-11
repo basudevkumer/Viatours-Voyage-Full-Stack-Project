@@ -4,19 +4,10 @@ import DestinationsHero from "@/sections/destinations/DestinationsHero";
 import QuickChipsRow from "@/sections/destinations/QuickChipsRow";
 import FeaturedDestinations from "@/sections/destinations/FeaturedDestinations";
 import DestinationExplorer from "@/sections/destinations/DestinationExplorer";
-import BrowseByRegion from "@/sections/destinations/BrowseByRegion";
 import BestTimeToTravel from "@/sections/destinations/BestTimeToTravel";
-import TravelStylePicks from "@/sections/destinations/TravelStylePicks";
 import DestinationToursCrossSell from "@/sections/destinations/DestinationToursCrossSell";
-import DestinationPlanner from "@/sections/destinations/DestinationPlanner";
 import DestinationInquiry from "@/sections/destinations/DestinationInquiry";
-import GroupCorporateBanner from "@/sections/destinations/GroupCorporateBanner";
-import TravelExpertBlock from "@/sections/destinations/TravelExpertBlock";
-import WhyPlanWithUs from "@/sections/destinations/WhyPlanWithUs";
-import DestinationSocialProof from "@/sections/destinations/DestinationSocialProof";
-import DestinationTravelGuides from "@/sections/destinations/DestinationTravelGuides";
 import DestinationFAQ from "@/sections/destinations/DestinationFAQ";
-import DestinationNewsletterCTA from "@/sections/destinations/DestinationNewsletterCTA";
 import StickyMobileBar from "@/components/shared/StickyMobileBar";
 import Skeleton from "@/components/ui/Skeleton";
 
@@ -83,44 +74,17 @@ export default function DestinationsPage() {
         <DestinationExplorer />
       </Suspense>
 
-      {/* 5. Browse By Region Cards */}
-      <BrowseByRegion />
-
-      {/* 6. Where to Go By Month (Best Time To Travel) */}
+      {/* 5. Where to Go By Month (Best Time To Travel) */}
       <BestTimeToTravel />
 
-      {/* 7. Travel-Style Picks */}
-      <TravelStylePicks />
-
-      {/* 8. Popular Tours in Top Destinations (Cross-sell) */}
+      {/* 6. Popular Tours in Top Destinations (Cross-sell) */}
       <DestinationToursCrossSell />
 
-      {/* 9. Not Sure Where to Go? 3-Question Mini Planner */}
-      <DestinationPlanner />
-
-      {/* 10. Main Lead Capture: Plan My Trip */}
+      {/* 7. Main Lead Capture: Plan My Trip */}
       <DestinationInquiry type="trip" id="plan-my-trip" />
 
-      {/* 11. Group & Corporate Travel Banner */}
-      <GroupCorporateBanner />
-
-      {/* 12. Talk to a Travel Expert */}
-      <TravelExpertBlock />
-
-      {/* 13. Why Plan with Viatours */}
-      <WhyPlanWithUs />
-
-      {/* 14. Social Proof & Factual Operational Stats */}
-      <DestinationSocialProof />
-
-      {/* 15. Travel Guides & Articles */}
-      <DestinationTravelGuides />
-
-      {/* 16. Comprehensive FAQs with JSON-LD Schema */}
+      {/* 8. Comprehensive FAQs with JSON-LD Schema */}
       <DestinationFAQ />
-
-      {/* 17. Newsletter & Final Conversion CTA */}
-      <DestinationNewsletterCTA />
 
       {/* Global Sticky Mobile Action Bar */}
       <StickyMobileBar searchHref="#explorer" planHref="#plan-my-trip" />
