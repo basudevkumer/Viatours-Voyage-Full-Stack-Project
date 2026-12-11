@@ -4,14 +4,9 @@ import DealsHero from "@/sections/deals/DealsHero";
 import DealTypeTabs from "@/sections/deals/DealTypeTabs";
 import FeaturedDeals from "@/sections/deals/FeaturedDeals";
 import DealsDiscovery from "@/sections/deals/DealsDiscovery";
-import DealsByDestination from "@/sections/deals/DealsByDestination";
 import HowDealsWork from "@/sections/deals/HowDealsWork";
 import DealAlertForm from "@/sections/deals/DealAlertForm";
-import DealsGroupBanner from "@/sections/deals/DealsGroupBanner";
-import DealsExpertBlock from "@/sections/deals/DealsExpertBlock";
-import DealsInspiration from "@/sections/deals/DealsInspiration";
 import DealsFAQ from "@/sections/deals/DealsFAQ";
-import DealsFinalCTA from "@/sections/deals/DealsFinalCTA";
 import StickyMobileBar from "@/components/shared/StickyMobileBar";
 import Skeleton from "@/components/ui/Skeleton";
 import Reveal from "@/components/animation/Reveal";
@@ -22,7 +17,6 @@ import {
   getDealCategories,
   getDealTerms,
 } from "@/services/dealService";
-import { getGuides } from "@/services/guideService";
 
 export const metadata = createMetadata({
   title: "Travel Deals & Verified Special Offers | Viatours Voyage",
@@ -57,14 +51,12 @@ export default async function DealsPage() {
     categoriesRes,
     termsRes,
     dealsRes,
-    guidesRes,
   ] = await Promise.all([
     getFeaturedDeals(),
     getDealDestinations(),
     getDealCategories(),
     getDealTerms(),
     getDeals({ pageSize: 50 }),
-    getGuides({ pageSize: 3 }),
   ]);
 
   const featuredData = featuredRes?.data || null;
@@ -73,7 +65,6 @@ export default async function DealsPage() {
   const terms = termsRes?.data || [];
   const dealsData = dealsRes?.data || [];
   const counts = dealsRes?.counts || { all: 0, tours: 0, experiences: 0 };
-  const guides = guidesRes?.data || [];
 
   // BreadcrumbList Schema
   const breadcrumbSchema = {
@@ -163,29 +154,14 @@ export default async function DealsPage() {
           />
         </Suspense>
 
-        {/* 5. Deals by Destination (DestinationCards with Computed Deal Counts) */}
-        <DealsByDestination destinations={destinations} />
-
-        {/* 6. How Our Deals Work (Trust & Consumer Protection Standards) */}
+        {/* 5. How Our Deals Work (Trust & Consumer Protection Standards) */}
         <HowDealsWork terms={terms} />
 
-        {/* 7. Deal Alerts (Main Client Hunting Block) */}
+        {/* 6. Deal Alerts (Main Client Hunting Block) */}
         <DealAlertForm />
 
-        {/* 8. Group & Corporate Savings Quote Banner */}
-        <DealsGroupBanner />
-
-        {/* 9. Talk to a Travel Expert Consultation Block */}
-        <DealsExpertBlock />
-
-        {/* 10. Destination Timing & Travel Guide Inspiration */}
-        <DealsInspiration guides={guides} />
-
-        {/* 11. Frequently Asked Questions & FAQPage Schema */}
+        {/* 7. Frequently Asked Questions & FAQPage Schema */}
         <DealsFAQ />
-
-        {/* 12. Newsletter Form & Final CTABanner */}
-        <DealsFinalCTA />
       </Reveal>
 
       {/* Persistent Dismissible Mobile Sticky CTA Bar */}
