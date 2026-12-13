@@ -27,7 +27,7 @@ const contactSteps = [
 
 export default function ContactProcess() {
   return (
-    <section className="bg-white py-12 sm:py-16 lg:py-20" aria-label="What happens next">
+    <section className="bg-bg-sky py-12 sm:py-16 lg:py-20" aria-label="What happens next">
       <Container>
         <div className="mx-auto max-w-5xl">
           <SectionHeading

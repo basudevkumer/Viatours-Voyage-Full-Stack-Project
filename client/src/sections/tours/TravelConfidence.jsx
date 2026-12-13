@@ -28,7 +28,7 @@ const confidenceItems = [
 
 export default function TravelConfidence() {
   return (
-    <section className="bg-white py-14 sm:py-20" id="travel-confidence">
+    <section className="bg-bg-mint py-14 sm:py-20" id="travel-confidence">
       <Container>
         <SectionHeading
           eyebrow="WHY BOOK WITH VIATOURS"

@@ -37,7 +37,7 @@ export default function DestinationToursCrossSell() {
   }, [activeDestination]);
 
   return (
-    <Section bg="grey" spacing="md" id="popular-tours">
+    <Section bg="sky" spacing="md" id="popular-tours">
       <SectionHeading
         eyebrow="HANDCRAFTED ITINERARIES"
         title="Popular tours in top destinations"

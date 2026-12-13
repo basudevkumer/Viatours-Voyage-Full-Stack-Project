@@ -88,7 +88,7 @@ export default function AboutPartnerBlock() {
   };
 
   return (
-    <section className="bg-white py-12 sm:py-16 lg:py-20" id="partner-with-us">
+    <section className="bg-bg-mint py-12 sm:py-16 lg:py-20" id="partner-with-us">
       <Container>
         <SectionHeading
           eyebrow="SUPPLY & BUSINESS GROWTH"

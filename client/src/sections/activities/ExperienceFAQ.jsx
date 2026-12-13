@@ -18,7 +18,7 @@ export default function ExperienceFAQ() {
   };
 
   return (
-    <section className="py-14 sm:py-20" id="experience-faqs">
+    <section className="bg-bg-lavender py-14 sm:py-20" id="experience-faqs">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}

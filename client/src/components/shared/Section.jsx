@@ -5,6 +5,11 @@ const backgrounds = {
   white: "bg-white",
   grey: "bg-bg-grey",
   cream: "bg-bg-cream",
+  lavender: "bg-bg-lavender",
+  sky: "bg-bg-sky",
+  sand: "bg-bg-sand",
+  mint: "bg-bg-mint",
+  peach: "bg-bg-peach",
   dark: "bg-dark",
 };
 const spacing = {

@@ -174,7 +174,7 @@ export default function GuideDiscovery() {
   }, [filtered, visibleCount]);
 
   return (
-    <section id="guides" className="scroll-mt-24 py-14 sm:py-20 bg-gray7/40">
+    <section id="guides" className="scroll-mt-24 bg-bg-lavender py-14 sm:py-20">
       <Container>
         <SectionHeading
           eyebrow="BROWSE THE ARCHIVE"

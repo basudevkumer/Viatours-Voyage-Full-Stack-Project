@@ -94,7 +94,7 @@ export default function BuildYourDay() {
   ];
 
   return (
-    <section className="py-14 sm:py-20 bg-white" id="build-your-day">
+    <section className="bg-bg-mint py-14 sm:py-20" id="build-your-day">
       <Container>
         <div className="mx-auto max-w-5xl">
           <SectionHeading

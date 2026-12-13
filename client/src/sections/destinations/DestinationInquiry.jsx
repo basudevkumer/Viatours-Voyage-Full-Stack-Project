@@ -113,7 +113,7 @@ export default function DestinationInquiry({
   };
 
   return (
-    <Section bg="grey" spacing="md" id={id} className={className}>
+    <Section bg="peach" spacing="md" id={id} className={className}>
       <div className="mx-auto max-w-4xl">
         <SectionHeading
           eyebrow={type === "group" ? "GROUP & CORPORATE TRAVEL" : type === "call" ? "EXPERT CONSULTATION" : "CUSTOM TRIP PLANNING"}

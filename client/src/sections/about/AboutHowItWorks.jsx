@@ -8,7 +8,7 @@ export default function AboutHowItWorks({ processSteps = [] }) {
   if (!processSteps.length) return null;
 
   return (
-    <section className="bg-white py-12 sm:py-16 lg:py-20" id="how-it-works">
+    <section className="bg-bg-sand py-12 sm:py-16 lg:py-20" id="how-it-works">
       <Container>
         <SectionHeading
           eyebrow="OUR PROCESS"

@@ -14,7 +14,7 @@ export default function FeaturedDestinations() {
   const compact = featured.slice(1, 4);
 
   return (
-    <Section bg="white" spacing="md" id="featured-destinations">
+    <Section bg="sky" spacing="md" id="featured-destinations">
       <SectionHeading
         eyebrow="EDITORIAL SPOTLIGHT"
         title="Featured destinations"

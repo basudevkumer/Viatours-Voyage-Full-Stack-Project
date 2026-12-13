@@ -47,7 +47,7 @@ export default function ContactFAQ() {
   };
 
   return (
-    <section className="bg-white py-12 sm:py-16 lg:py-20" id="contact-faq" aria-label="Frequently asked questions">
+    <section className="bg-bg-lavender py-12 sm:py-16 lg:py-20" id="contact-faq" aria-label="Frequently asked questions">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}

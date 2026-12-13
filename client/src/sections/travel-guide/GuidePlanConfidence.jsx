@@ -32,7 +32,7 @@ const funnelCards = [
 
 export default function GuidePlanConfidence() {
   return (
-    <section className="bg-gray7/40 py-14 sm:py-20 border-b border-gray6" id="plan-with-confidence">
+    <section className="border-b border-gray6 bg-bg-mint py-14 sm:py-20" id="plan-with-confidence">
       <Container>
         <SectionHeading
           eyebrow="READY FOR THE NEXT STEP?"

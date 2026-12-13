@@ -7,7 +7,7 @@ import { FiArrowRight } from "react-icons/fi";
 
 export default function TravelStyles() {
   return (
-    <section className="py-14 sm:py-20 bg-gray7/30" id="travel-styles">
+    <section className="bg-bg-sand py-14 sm:py-20" id="travel-styles">
       <Container>
         <SectionHeading
           eyebrow="FIND YOUR TRAVEL STYLE"

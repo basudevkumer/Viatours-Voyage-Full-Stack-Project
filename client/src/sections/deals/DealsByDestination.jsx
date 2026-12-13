@@ -11,7 +11,7 @@ export default function DealsByDestination({ destinations = [] }) {
   }
 
   return (
-    <section className="border-t border-gray6 bg-gray7/40 py-12 sm:py-16 lg:py-20" id="deals-by-destination">
+    <section className="border-t border-gray6 bg-bg-sky py-12 sm:py-16 lg:py-20" id="deals-by-destination">
       <Container>
         <SectionHeading
           eyebrow="SAVINGS BY REGION"

@@ -12,7 +12,7 @@ export default function PopularTours() {
   const popularList = tours.filter((t) => t.featured || t.popular).slice(0, 4);
 
   return (
-    <section className="bg-white py-14 sm:py-20" id="popular-tours">
+    <section className="bg-bg-sky py-14 sm:py-20" id="popular-tours">
       <Container>
         <SectionHeading
           eyebrow="TRAVELERS' FAVOURITES"

@@ -5,7 +5,7 @@ import { destinationValueProps } from "./data";
 
 export default function WhyPlanWithUs() {
   return (
-    <Section bg="grey" spacing="md" id="why-plan-with-us">
+    <Section bg="mint" spacing="md" id="why-plan-with-us">
       <SectionHeading
         eyebrow="WHY TRAVEL WITH VIATOURS"
         title="Thoughtful planning, verified operators, real support"

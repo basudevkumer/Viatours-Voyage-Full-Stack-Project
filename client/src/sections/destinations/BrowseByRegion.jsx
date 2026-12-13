@@ -8,7 +8,7 @@ export default function BrowseByRegion() {
   const regionList = regions.filter((r) => r.id !== "all");
 
   return (
-    <Section bg="white" spacing="md" id="regions">
+    <Section bg="sand" spacing="md" id="regions">
       <SectionHeading
         eyebrow="GEOGRAPHICAL REGIONS"
         title="Browse by continent & region"

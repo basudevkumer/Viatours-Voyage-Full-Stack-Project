@@ -47,7 +47,7 @@ export default function DealsFAQ() {
   };
 
   return (
-    <section className="bg-white py-12 sm:py-16 lg:py-20" id="deals-faq">
+    <section className="bg-bg-lavender py-12 sm:py-16 lg:py-20" id="deals-faq">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}

@@ -45,7 +45,7 @@ export default function ContactHub() {
   return (
     <section
       id="contact-form"
-      className="scroll-mt-24 bg-bg-field py-10 sm:py-14 lg:py-16"
+      className="scroll-mt-24 bg-bg-peach py-10 sm:py-14 lg:py-16"
       aria-label="Contact and inquiry form hub"
     >
       <Container>

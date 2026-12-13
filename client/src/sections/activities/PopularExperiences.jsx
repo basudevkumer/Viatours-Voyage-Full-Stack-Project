@@ -12,7 +12,7 @@ export default function PopularExperiences() {
   const popularList = experiences.filter((e) => e.featured || e.popular).slice(0, 4);
 
   return (
-    <section className="bg-white py-14 sm:py-20" id="popular-experiences">
+    <section className="bg-bg-sky py-14 sm:py-20" id="popular-experiences">
       <Container>
         <SectionHeading
           eyebrow="GUEST FAVORITES"

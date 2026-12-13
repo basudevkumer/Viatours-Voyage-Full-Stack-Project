@@ -24,7 +24,7 @@ export default function BestTimeToTravel() {
   }, [activeMonthData]);
 
   return (
-    <Section bg="grey" spacing="md" id="best-time">
+    <Section bg="sand" spacing="md" id="best-time">
       <SectionHeading
         eyebrow="SEASONAL TRAVEL GUIDE"
         title="Where to go by month"

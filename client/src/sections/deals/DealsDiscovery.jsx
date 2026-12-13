@@ -199,7 +199,7 @@ export default function DealsDiscovery({
   const hasMore = visibleCount < deals.length;
 
   return (
-    <section className="scroll-mt-24 py-12 sm:py-16 lg:py-20" id="deals">
+    <section className="scroll-mt-24 bg-bg-lavender py-12 sm:py-16 lg:py-20" id="deals">
       <Container>
         <SectionHeading
           eyebrow="EXPLORE VERIFIED OFFERS"

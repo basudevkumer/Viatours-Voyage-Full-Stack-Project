@@ -20,7 +20,7 @@ export default function AboutFAQ() {
   };
 
   return (
-    <section className="bg-white py-12 sm:py-16 lg:py-20" id="about-faq">
+    <section className="bg-bg-lavender py-12 sm:py-16 lg:py-20" id="about-faq">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}

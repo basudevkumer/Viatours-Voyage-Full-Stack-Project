@@ -8,11 +8,7 @@ import WhyChooseUs from "@/sections/home/WhyChooseUs";
 import SocialProof from "@/sections/home/SocialProof";
 import HowItWorks from "@/sections/home/HowItWorks";
 import TripInquiry from "@/sections/home/TripInquiry";
-import GroupTravel from "@/sections/home/GroupTravel";
-import PartnerBanner from "@/sections/home/PartnerBanner";
-import TravelGuides from "@/sections/home/TravelGuides";
 import HomeFAQ from "@/sections/home/HomeFAQ";
-import Newsletter from "@/sections/home/Newsletter";
 import FinalCTA from "@/sections/home/FinalCTA";
 import StickyMobileBar from "@/components/shared/StickyMobileBar";
 import HomeMotion from "@/components/animation/HomeMotion";
@@ -88,22 +84,10 @@ export default async function Home() {
         {/* 10. NEW — Bespoke trip planning & qualified lead capture */}
         <TripInquiry />
 
-        {/* 11. NEW — Private groups & corporate retreats */}
-        <GroupTravel />
-
-        {/* 12. NEW — Supply growth: Partner with us / local guides */}
-        <PartnerBanner />
-
-        {/* 13. Travel guides — SEO inspiration & editorial guides */}
-        <TravelGuides />
-
-        {/* 14. Frequently Asked Questions — Real objection handling + JSON-LD */}
+        {/* 11. Frequently Asked Questions — Real objection handling + JSON-LD */}
         <HomeFAQ />
 
-        {/* 15. Newsletter — Value-led copy with explicit privacy reassurance */}
-        <Newsletter />
-
-        {/* 16. Final CTA — Split banner with primary action & direct support hotline */}
+        {/* 12. Final CTA — Split banner with primary action & direct support hotline */}
         <FinalCTA />
       </HomeMotion>
 

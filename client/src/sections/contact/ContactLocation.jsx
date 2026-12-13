@@ -7,7 +7,7 @@ export default function ContactLocation() {
   if (!SITE_CONFIG.address?.formatted) return null;
 
   return (
-    <section className="bg-bg-field py-12 sm:py-16 lg:py-20" aria-label="Headquarters location">
+    <section className="bg-bg-sand py-12 sm:py-16 lg:py-20" aria-label="Headquarters location">
       <Container>
         <div className="mx-auto max-w-4xl">
           <SectionHeading

@@ -15,7 +15,7 @@ export default async function SpecialDeals() {
   }
 
   return (
-    <section className="py-14 sm:py-20 bg-gray7/40 border-t border-b border-gray6" id="deals">
+    <section className="border-y border-gray6 bg-bg-peach py-14 sm:py-20" id="deals">
       <Container>
         <SectionHeading
           eyebrow="SEASONAL SAVINGS"

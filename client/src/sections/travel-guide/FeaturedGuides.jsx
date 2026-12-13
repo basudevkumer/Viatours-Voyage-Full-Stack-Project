@@ -14,7 +14,7 @@ export default async function FeaturedGuides() {
   const { featured, editorsPicks } = result.data;
 
   return (
-    <section className="bg-white py-14 sm:py-20 border-b border-gray6" id="featured-guides">
+    <section className="border-b border-gray6 bg-bg-sky py-14 sm:py-20" id="featured-guides">
       <Container>
         <SectionHeading
           eyebrow="EDITOR'S CHOICE"

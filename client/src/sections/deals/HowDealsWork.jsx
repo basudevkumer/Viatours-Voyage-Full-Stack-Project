@@ -63,7 +63,7 @@ export default function HowDealsWork({ terms = [] }) {
   ];
 
   return (
-    <section className="bg-white py-12 sm:py-16 lg:py-20" id="how-deals-work">
+    <section className="bg-bg-mint py-12 sm:py-16 lg:py-20" id="how-deals-work">
       <Container>
         <SectionHeading
           eyebrow="TRANSPARENCY & INTEGRITY"

@@ -36,7 +36,7 @@ const resources = [
 
 export default function ContactQuickHelp() {
   return (
-    <section className="bg-bg-field py-12 sm:py-16 lg:py-20" aria-label="Self-service resources">
+    <section className="bg-bg-mint py-12 sm:py-16 lg:py-20" aria-label="Self-service resources">
       <Container>
         <div className="mx-auto max-w-5xl">
           <SectionHeading

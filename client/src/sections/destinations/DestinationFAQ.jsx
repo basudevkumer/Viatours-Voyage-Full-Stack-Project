@@ -20,7 +20,7 @@ export default function DestinationFAQ({ faqs = destinationsGeneralFaqs, title, 
   };
 
   return (
-    <Section bg="grey" spacing="md" id="faqs">
+    <Section bg="lavender" spacing="md" id="faqs">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}

@@ -9,7 +9,7 @@ export default async function ExperienceCategories() {
   const categories = result.success ? result.data : [];
 
   return (
-    <section className="py-14 sm:py-20" id="categories">
+    <section className="bg-bg-sand py-14 sm:py-20" id="categories">
       <Container>
         <SectionHeading
           eyebrow="DISCOVER BY INTEREST"

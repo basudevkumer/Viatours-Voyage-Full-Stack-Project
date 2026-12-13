@@ -28,7 +28,7 @@ export default function FeaturedDeals({ featuredData }) {
   const { primary, highlights = [] } = featuredData;
 
   return (
-    <section className="bg-bg-alt py-12 sm:py-16 lg:py-20" id="featured-deals">
+    <section className="bg-bg-peach py-12 sm:py-16 lg:py-20" id="featured-deals">
       <Container>
         <SectionHeading
           eyebrow="TOP AUDITED SAVINGS"

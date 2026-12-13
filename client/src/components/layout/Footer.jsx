@@ -5,11 +5,19 @@ import NewsletterForm from "@/components/shared/NewsletterForm";
 import PaymentMethods from "@/components/shared/PaymentMethods";
 import { SITE_CONFIG } from "@/lib/site";
 
-const Footer = () => {
+const Footer = ({ variant = "home" }) => {
+  const isInner = variant === "inner";
+
   return (
-    <footer>
+    <footer className={isInner ? "border-t border-gray6 bg-bg-grey" : ""}>
       {/* ─── Main Footer Body ─── */}
-      <div className="bg-commonbg rounded-[16px] sm:rounded-[20px] lg:rounded-[24px] mx-3 sm:mx-4 lg:mx-[30px]">
+      <div
+        className={
+          isInner
+            ? "bg-bg-cream"
+            : "bg-commonbg rounded-[16px] sm:rounded-[20px] lg:rounded-[24px] mx-3 sm:mx-4 lg:mx-[30px]"
+        }
+      >
         <Container>
           {/* ─── Top CTA Bar ─── */}
           <div className="pt-10 sm:pt-14 lg:pt-[95px] pb-6 sm:pb-8 lg:pb-[64px] flex flex-col sm:flex-row sm:items-center justify-between gap-4 sm:gap-6 border-b border-accent/25">

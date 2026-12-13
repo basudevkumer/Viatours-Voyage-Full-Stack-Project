@@ -238,7 +238,7 @@ export default function TourDiscovery() {
   }, [filtered, visibleCount]);
 
   return (
-    <section id="discover" className="scroll-mt-24 py-14 sm:py-20 bg-gray7/40">
+    <section id="discover" className="scroll-mt-24 bg-bg-lavender py-14 sm:py-20">
       <Container>
         <SectionHeading
           eyebrow="CURATED EXPLORATIONS"

@@ -20,7 +20,7 @@ export default function AboutPillars({ pillars = [], stats = {} }) {
   };
 
   return (
-    <section className="bg-white py-12 sm:py-16 lg:py-20" id="what-we-do">
+    <section className="bg-bg-sky py-12 sm:py-16 lg:py-20" id="what-we-do">
       <Container>
         <SectionHeading
           eyebrow="WHAT WE DO"

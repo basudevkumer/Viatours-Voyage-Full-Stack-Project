@@ -110,7 +110,7 @@ export default function DayPlanInquiry({ id = "day-plan-inquiry", type = "daypla
   };
 
   return (
-    <Section bg="grey" spacing="md" id={id}>
+    <Section bg="peach" spacing="md" id={id}>
       <div className="mx-auto max-w-4xl">
         <SectionHeading
           eyebrow="DAY PLAN & BESPOKE ACTIVITIES"

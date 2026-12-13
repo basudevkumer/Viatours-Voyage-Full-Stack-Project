@@ -14,7 +14,7 @@ export default function PageHero({
   return (
     <section
       className={cn(
-        "relative overflow-hidden bg-dark pt-32 text-white sm:pt-36 lg:pt-40",
+        "relative flex min-h-[360px] items-end overflow-hidden bg-dark pt-28 text-white sm:min-h-[400px] sm:pt-32 lg:min-h-[440px] lg:pt-36",
         className,
       )}
     >
@@ -22,7 +22,7 @@ export default function PageHero({
       <Container>
         <div
           className={cn(
-            "relative grid items-center gap-10 pb-14 lg:grid-cols-[1fr_430px] lg:pb-20",
+            "relative grid w-full items-center gap-10 pb-12 lg:grid-cols-[1fr_430px] lg:pb-16",
             !media && "lg:grid-cols-1",
           )}
         >

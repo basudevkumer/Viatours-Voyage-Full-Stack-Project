@@ -157,7 +157,7 @@ export default function DestinationExplorer() {
   ).length;
 
   return (
-    <Section bg="grey" spacing="md" id="explorer" className="scroll-mt-24">
+    <Section bg="lavender" spacing="md" id="explorer" className="scroll-mt-24">
       <SectionHeading
         eyebrow="GLOBAL EXPLORER"
         title="Find your ideal destination"

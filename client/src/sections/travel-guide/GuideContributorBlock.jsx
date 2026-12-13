@@ -77,7 +77,7 @@ export default function GuideContributorBlock() {
   };
 
   return (
-    <section className="bg-gray7/30 py-14 sm:py-20 border-t border-gray6" id="contribute-a-guide">
+    <section className="border-t border-gray6 bg-bg-sand py-14 sm:py-20" id="contribute-a-guide">
       <Container>
         <div className="mx-auto max-w-4xl rounded-2xl border border-gray6 bg-white p-6 sm:p-10 shadow-xs">
           <div className="mb-6 flex items-start gap-4">
