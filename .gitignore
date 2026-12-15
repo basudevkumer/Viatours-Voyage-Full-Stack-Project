@@ -17,6 +17,13 @@
 **/dist/
 **/build/
 **/coverage/
+**/uploads/
+**/logs/
+**/tmp/
+
+# Tooling caches
+.turbo/
+.cache/
 
 # Environment / secrets
 **/.env
@@ -45,3 +52,7 @@ Thumbs.db
 # TypeScript / tooling
 *.tsbuildinfo
 next-env.d.ts
+
+# Test and local runtime files
+*.pid
+*.seed
