@@ -45,7 +45,29 @@ const createTour = async (req, res) => {
   }
 };
 
-module.exports = {
-  createTour,
+const getPublishedTours = async (req, res) => {
+  try {
+    const tours = await Tour.find({
+      isPublish: true,
+    })
+      .populate("createdByAdmin", "name email")
+      .sort({ createAt: -1 });
+
+    return res.status(200).json({
+      success: true,
+      count: tours.length,
+      tours,
+    });
+  } catch (error) {
+    return res.status(500).json({
+      success: false,
+      message: "Could not get tours",
+      error: error.message,
+    });
+  }
 };
 
+module.exports = {
+  createTour,
+  getPublishedTours,
+};
