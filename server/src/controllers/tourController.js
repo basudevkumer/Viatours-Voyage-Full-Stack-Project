@@ -1,3 +1,4 @@
+const mongoose = require("mongoose");
 const Tour = require("../models/Tour");
 
 const createTour = async (req, res) => {
@@ -67,7 +68,44 @@ const getPublishedTours = async (req, res) => {
   }
 };
 
+const getTourId = async (req, res) => {
+  try {
+    const { id } = req.params;
+
+    if (!mongoose.Types.ObjectId.isValid(id)) {
+      return res.status(400).json({
+        success: false,
+        message: "Invalid tour ID",
+      });
+    }
+
+    const tour = await Tour.findOne({
+      _id: id,
+      isPublish: true,
+    }).populate("createdByAdmin", "name email");
+
+    if (!tour) {
+      return res.status(404).json({
+        success: false,
+        message: "Tour not found",
+      });
+    }
+
+    return res.status(200).json({
+      success: true,
+      tour,
+    });
+  } catch (error) {
+    return res.status(500).json({
+      success: false,
+      message: "Could not get tour details",
+      error: error.message,
+    });
+  }
+};
+
 module.exports = {
   createTour,
   getPublishedTours,
+  getTourId,
 };
